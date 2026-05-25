@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astratask - Organize seu dia</title>
+    <style>
+        /* Reset básico para manter o site limpo */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* Paleta de Cores: Preto e Roxo */
+        :root {
+            --bg-color: #121212; /* Preto suave */
+            --bg-section: #1e1e1e; /* Cinza escuro para cards */
+            --primary-purple: #9b59b6; /* Roxo principal */
+            --dark-purple: #4a235a; /* Roxo escuro para gradientes */
+            --text-light: #f5f5f5; /* Texto branco/claro */
+            --text-muted: #b3b3b3;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho com fundo gradiente escuro/roxo */
+        header {
+            background: linear-gradient(135deg, var(--bg-color) 0%, var(--dark-purple) 100%);
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 3px solid var(--primary-purple);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            color: #fff;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Barra de Navegação */
+        nav {
+            background-color: #000;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #333;
+        }
+
+        nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--primary-purple);
+        }
+
+        /* Seções Gerais */
+        section {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            color: var(--primary-purple);
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 30px;
+        }
+
+        p.section-desc {
+            text-align: center;
+            font-size: 1.1rem;
+            margin-bottom: 40px;
+            color: var(--text-muted);
+        }
+
+        /* Grid de Funcionalidades */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background-color: var(--bg-section);
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 5px solid var(--primary-purple);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: #fff;
+            margin-bottom: 15px;
+        }
+
+        .card ul {
+            list-style-position: inside;
+            color: var(--text-muted);
+        }
+
+        /* Lista da Equipe */
+        .team-list {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        .team-list li {
+            background-color: var(--bg-section);
+            padding: 12px 20px;
+            border-radius: 30px;
+            font-size: 0.95rem;
+            border: 1px solid #333;
+        }
+
+        .team-list span {
+            color: var(--primary-purple);
+            font-weight: bold;
+            margin-left: 8px;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #000;
+            color: var(--text-muted);
+            text-align: center;
+            padding: 20px;
+            border-top: 1px solid #333;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Astratask</h1>
+        <p>Aplicativo desenvolvido para ajudar usuários a registrar e controlar tarefas, como compromissos e atividades do dia a dia.</p>
+    </header>
+
+    <nav>
+        <a href="#sobre">Sobre o App</a>
+        <a href="#funcionalidades">Funcionalidades</a>
+        <a href="#equipe">Equipe</a>
+    </nav>
+
+    <section id="sobre">
+        <h2>Organização Simples e Eficiente</h2>
+        <p class="section-desc">
+            O Astratask é a solução ideal para estudantes, profissionais e qualquer pessoa que deseja se organizar melhor no dia a dia. Gerencie suas tarefas de forma prática para não perder nenhum prazo.
+        </p>
+    </section>
+
+    <section id="funcionalidades">
+        <h2>Principais Funcionalidades</h2>
+        <div class="features-grid">
+            <div class="card">
+                <h3>Acesso Seguro</h3>
+                <p>Crie sua conta informando Nome, E-mail e Senha. Acesse facilmente o sistema através do seu Login para ter seus dados sempre à mão.</p>
+            </div>
+            <div class="card">
+                <h3>Gerenciamento Completo</h3>
+                <ul>
+                    <li>Cadastrar novas tarefas</li>
+                    <li>Editar informações</li>
+                    <li>Excluir tarefas antigas</li>
+                    <li>Marcar como concluídas ou pendentes</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Organização Personalizada</h3>
+                <p>Mantenha o foco no que importa! Organize seus afazeres por <strong>datas</strong> específicas ou por <strong>prioridades</strong> (Alta, Média e Baixa).</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="equipe">
+        <h2>Desenvolvedores</h2>
+        <ul class="team-list">
+            <li>Mayara Meneguiti Custódio <span>3025102572</span></li>
+            <li>Lucas Reis Amorim <span>3025101247</span></li>
+            <li>Wendell Samuel da Cunha <span>3025102054</span></li>
+            <li>Pedro Henrique de Oliveira Cardoso <span>3025102213</span></li>
+            <li>Guilherme Francisco Elario Souza <span>3025100746</span></li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Astratask - Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
